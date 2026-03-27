@@ -1,0 +1,355 @@
+{
+  "owner": "Masked Gaming (@MaskedandDegen)",
+  "wallet": "EFCfT1VrW9dHHQKauc3XUmjdDYBMcoEwQELVFS5uxNAB",
+  "total_xp": 36400,
+  "pairs_complete": 20,
+  "tools_built": 40,
+  "bugs_fixed_total": 2,
+  "clean_sweeps": 0,
+  "completed_pairs": [
+    {
+      "pair_id": "PAIR-01-PHONEPROOF",
+      "name": "PHONEPROOF",
+      "tools": [
+        "SIMID",
+        "PORTKEY"
+      ],
+      "complexity": 3,
+      "xp_earned": 1600,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7899015,
+      "test_hash": "6775883ca84bdd96"
+    },
+    {
+      "pair_id": "PAIR-02-ZEROSIGHT",
+      "name": "ZEROSIGHT",
+      "tools": [
+        "ZKCOMMIT",
+        "ZKREVEAL"
+      ],
+      "complexity": 4,
+      "xp_earned": 1800,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7899306,
+      "test_hash": "a173d90315dff81f"
+    },
+    {
+      "pair_id": "PAIR-03-MESHPAY",
+      "name": "MESHPAY",
+      "tools": [
+        "MESHNODE",
+        "OFFLINE-PAY"
+      ],
+      "complexity": 3,
+      "xp_earned": 1600,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.789941,
+      "test_hash": "0b6187d8213b8b71"
+    },
+    {
+      "pair_id": "PAIR-04-REPVEST",
+      "name": "REPVEST",
+      "tools": [
+        "REPLOCK",
+        "VESTVAULT"
+      ],
+      "complexity": 4,
+      "xp_earned": 1800,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7899475,
+      "test_hash": "7359033437ffa46b"
+    },
+    {
+      "pair_id": "PAIR-05-SIMCHAIN",
+      "name": "SIMCHAIN",
+      "tools": [
+        "SIMIO",
+        "USSD-CHAIN"
+      ],
+      "complexity": 3,
+      "xp_earned": 1600,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7899523,
+      "test_hash": "7fe2c222280d02e8"
+    },
+    {
+      "pair_id": "PAIR-06-SYNTHESHOW",
+      "name": "SYNTHESHOW",
+      "tools": [
+        "SYNTHCLONE",
+        "SHOWTIME"
+      ],
+      "complexity": 4,
+      "xp_earned": 1800,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7899632,
+      "test_hash": "6924d088c613ec3d"
+    },
+    {
+      "pair_id": "PAIR-07-ANTIFRAGILE",
+      "name": "ANTIFRAGILE",
+      "tools": [
+        "SHIELDWALL",
+        "HYDRA"
+      ],
+      "complexity": 5,
+      "xp_earned": 2000,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7899714,
+      "test_hash": "e2c16c079591e58e"
+    },
+    {
+      "pair_id": "PAIR-08-LASTWORD",
+      "name": "LASTWORD",
+      "tools": [
+        "DEADHAND",
+        "ESTATE"
+      ],
+      "complexity": 4,
+      "xp_earned": 1800,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.789981,
+      "test_hash": "d7faf1d9b7cb9613"
+    },
+    {
+      "pair_id": "PAIR-09-GHOSTLEARN",
+      "name": "GHOSTLEARN",
+      "tools": [
+        "GHOSTMARK",
+        "LEARNVAULT"
+      ],
+      "complexity": 4,
+      "xp_earned": 1800,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7899866,
+      "test_hash": "2fac55bdd0791f55"
+    },
+    {
+      "pair_id": "PAIR-10-PERPETUUM",
+      "name": "PERPETUUM",
+      "tools": [
+        "DEFLUX",
+        "PERPETUUM"
+      ],
+      "complexity": 5,
+      "xp_earned": 2000,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7899916,
+      "test_hash": "2affb0d86d1df86c"
+    },
+    {
+      "pair_id": "PAIR-11-PRIVTAX",
+      "name": "PRIVTAX",
+      "tools": [
+        "VEILCONTRACT",
+        "TAXORACLE"
+      ],
+      "complexity": 4,
+      "xp_earned": 1900,
+      "bugs_fixed": 1,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7899983,
+      "test_hash": "c4cc2a63be8614a1"
+    },
+    {
+      "pair_id": "PAIR-12-BIOPROOF",
+      "name": "BIOPROOF",
+      "tools": [
+        "BIOVAULT",
+        "PROOFSELF"
+      ],
+      "complexity": 4,
+      "xp_earned": 1800,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7900035,
+      "test_hash": "165868ef0c580f89"
+    },
+    {
+      "pair_id": "PAIR-13-AGENTMARKET",
+      "name": "AGENTMARKET",
+      "tools": [
+        "X1-AIPAY",
+        "X1-AGENTPAY"
+      ],
+      "complexity": 4,
+      "xp_earned": 1800,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.790009,
+      "test_hash": "6a8a8cb8699ad5f4"
+    },
+    {
+      "pair_id": "PAIR-14-BTCNATIVE",
+      "name": "BTCNATIVE",
+      "tools": [
+        "ATOMLINK",
+        "NBTC"
+      ],
+      "complexity": 5,
+      "xp_earned": 2000,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7900145,
+      "test_hash": "f4efcd651dda5613"
+    },
+    {
+      "pair_id": "PAIR-15-FULLWATCH",
+      "name": "FULLWATCH",
+      "tools": [
+        "SENTINEL",
+        "BRIDGEWATCH"
+      ],
+      "complexity": 4,
+      "xp_earned": 1800,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7900193,
+      "test_hash": "8907685f53a11574"
+    },
+    {
+      "pair_id": "PAIR-16-GHOSTFINAL",
+      "name": "GHOSTFINAL",
+      "tools": [
+        "GHOSTNODE-PRIME",
+        "FINALIX"
+      ],
+      "complexity": 5,
+      "xp_earned": 2000,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7900243,
+      "test_hash": "7710976f7ca2e824"
+    },
+    {
+      "pair_id": "PAIR-17-QCACHE",
+      "name": "QCACHE",
+      "tools": [
+        "QAAE",
+        "DARKCACHE"
+      ],
+      "complexity": 4,
+      "xp_earned": 1900,
+      "bugs_fixed": 1,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7900314,
+      "test_hash": "6aa7e1bece9b9e01"
+    },
+    {
+      "pair_id": "PAIR-18-STUDIOPIPE",
+      "name": "STUDIOPIPE",
+      "tools": [
+        "ARCANA",
+        "APEX"
+      ],
+      "complexity": 3,
+      "xp_earned": 1600,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7900403,
+      "test_hash": "c297cade6b6c7e59"
+    },
+    {
+      "pair_id": "PAIR-19-REPFEED",
+      "name": "REPFEED",
+      "tools": [
+        "SCOREWALLET",
+        "ORACLE-X1"
+      ],
+      "complexity": 4,
+      "xp_earned": 1800,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7900462,
+      "test_hash": "9f6b625d687a69d4"
+    },
+    {
+      "pair_id": "PAIR-20-DEADCLOAK",
+      "name": "DEADCLOAK",
+      "tools": [
+        "DEADSWITCH",
+        "CHAINCLOAK"
+      ],
+      "complexity": 5,
+      "xp_earned": 2000,
+      "bugs_fixed": 0,
+      "clean_sweep": false,
+      "completed_at": 1774558051.7900524,
+      "test_hash": "e34a9acd38571846"
+    }
+  ],
+  "badges": [
+    {
+      "badge_type": "first_blood",
+      "awarded_at": 1774558051.7899199,
+      "trigger": "1st pair complete"
+    },
+    {
+      "badge_type": "handshake",
+      "awarded_at": 1774558051.7899556,
+      "trigger": "5 pairs complete"
+    },
+    {
+      "badge_type": "toolsmith",
+      "awarded_at": 1774558051.7899575,
+      "trigger": "10 tools built"
+    },
+    {
+      "badge_type": "ten_thousand",
+      "awarded_at": 1774558051.7899668,
+      "trigger": "10200 XP"
+    },
+    {
+      "badge_type": "five_star",
+      "awarded_at": 1774558051.789975,
+      "trigger": "Complexity-5 pair complete"
+    },
+    {
+      "badge_type": "double_figures",
+      "awarded_at": 1774558051.7899942,
+      "trigger": "10 pairs complete"
+    },
+    {
+      "badge_type": "systems_thinker",
+      "awarded_at": 1774558051.790028,
+      "trigger": "All monitoring pairs done"
+    },
+    {
+      "badge_type": "cryptographer",
+      "awarded_at": 1774558051.7900355,
+      "trigger": "All ZK/crypto pairs done"
+    },
+    {
+      "badge_type": "architect",
+      "awarded_at": 1774558051.7900555,
+      "trigger": "All 20 pairs complete"
+    },
+    {
+      "badge_type": "all_five_stars",
+      "awarded_at": 1774558051.790057,
+      "trigger": "All complexity-5 pairs done"
+    },
+    {
+      "badge_type": "arsenal",
+      "awarded_at": 1774558051.790058,
+      "trigger": "All 40 tools built"
+    },
+    {
+      "badge_type": "undertaker",
+      "awarded_at": 1774558051.7900589,
+      "trigger": "All mortality pairs done"
+    }
+  ],
+  "created_at": 1774558051.7898962,
+  "last_updated": 1774558592.945188
+}
